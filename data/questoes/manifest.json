@@ -1,0 +1,21 @@
+{
+  "arquivos": [
+    "lingua-portuguesa.json",
+    "nocoes-de-informatica.json",
+    "legislacao.json",
+    "direito-constitucional.json",
+    "direito-administrativo.json",
+    "linguagens-de-programacao.json",
+    "desenvolvimento-web-e-testes.json",
+    "arquitetura-microsservicos-e-pdpj-br.json",
+    "banco-de-dados.json",
+    "business-intelligence-e-ia.json",
+    "devops-e-devsecops.json",
+    "sistemas-operacionais-e-armazenamento.json",
+    "redes-de-computadores-e-nuvem.json",
+    "seguranca-da-informacao.json",
+    "gestao-e-governanca-de-ti.json",
+    "contratacoes-de-ti-e-normativos-do-cnj.json",
+    "ingles-tecnico.json"
+  ]
+}

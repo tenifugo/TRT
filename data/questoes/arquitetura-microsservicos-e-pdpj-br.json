@@ -1,0 +1,55 @@
+[
+  {
+    "id": "arquitetura-microsservicos-e-pdpj-br-001",
+    "materia": "Arquitetura, Microsserviços e PDPJ-Br",
+    "assunto": "SSO, Keycloak e OAuth2",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "No protocolo OAuth 2.0 (RFC 6749), qual papel desempenha o servidor responsável por autenticar o titular (Resource Owner) e emitir os tokens de acesso?",
+    "alternativas": [
+      "Resource Owner",
+      "Client",
+      "Authorization Server (Servidor de Autorização)",
+      "Resource Server (Servidor de Recursos)",
+      "Proxy reverso"
+    ],
+    "gabarito": "C",
+    "comentario": "O Authorization Server (ex.: Keycloak nesse papel) autentica o usuário e emite tokens (access token e, quando aplicável, refresh token). O Client solicita proteção/acesso em nome do usuário; o Resource Server hospeda os recursos protegidos e valida o token.",
+    "exemplo": true
+  },
+  {
+    "id": "arquitetura-microsservicos-e-pdpj-br-002",
+    "materia": "Arquitetura, Microsserviços e PDPJ-Br",
+    "assunto": "Spring, Spring Boot e Spring Cloud (Eureka, Zuul)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "No ecossistema Spring Cloud, qual componente é tradicionalmente utilizado como servidor de descoberta de serviços (Service Discovery / Service Registry) em uma arquitetura de microsserviços?",
+    "alternativas": [
+      "Netflix Zuul",
+      "Spring Cloud Config Server",
+      "Hibernate Envers",
+      "Netflix Eureka",
+      "MapStruct"
+    ],
+    "gabarito": "D",
+    "comentario": "Eureka é o service registry/discovery do Spring Cloud Netflix: os microsserviços se registram nele e os clientes localizam instâncias pelo nome lógico. Zuul é API Gateway; Config Server centraliza configurações; MapStruct gera mapeamento de DTOs; Envers audita entidades JPA.",
+    "exemplo": true
+  },
+  {
+    "id": "arquitetura-microsservicos-e-pdpj-br-003",
+    "materia": "Arquitetura, Microsserviços e PDPJ-Br",
+    "assunto": "Persistência (JPA 2, Hibernate, Envers, Flyway)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Na API JPA (Jakarta Persistence), o método EntityManager.persist(objeto) é o responsável por remover a entidade correspondente do banco de dados.",
+    "gabarito": "E",
+    "comentario": "ERRADO. O método que remove uma entidade gerenciada no banco de dados é EntityManager.remove(entidade). O método persist() torna persistente uma entidade transiente (INSERT no banco ao sincronizar a transação).",
+    "exemplo": true
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "contratacoes-de-ti-e-normativos-do-cnj-001",
+    "materia": "Contratações de TI e Normativos do CNJ",
+    "assunto": "Resolução CNJ 335/2020 (PJe e PDPJ-Br)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "A Resolução nº 335/2020 do Conselho Nacional de Justiça (CNJ) trata especificamente de:",
+    "alternativas": [
+      "Instituição da política pública para a governança e gestão do processo judicial eletrônico, integrando os tribunais na PDPJ-Br e mantendo o PJe como sistema prioritário",
+      "Instituição do Modelo de Requisitos para Sistemas Informatizados (Norma de Requisitos de 2009)",
+      "Aprovação da Estratégia Nacional de Segurança Cibernética exclusivamente para o CNJ",
+      "Criação da previdência dos servidores do Poder Judiciário",
+      "Regulamentação do repasse orçamentário de União para Tribunais"
+    ],
+    "gabarito": "A",
+    "comentario": "A Resolução CNJ nº 335/2020 institui a política pública para governança e gestão do processo judicial eletrônico, integra os tribunais com a Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) e mantém o PJe como sistema de processo eletrônico prioritário (requisito de interoperabilidade).",
+    "exemplo": true
+  },
+  {
+    "id": "contratacoes-de-ti-e-normativos-do-cnj-002",
+    "materia": "Contratações de TI e Normativos do CNJ",
+    "assunto": "Portaria CNJ 131/2021 (Grupo Revisor de Código-Fonte)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Qual é a finalidade central da Portaria nº 131/2021 do CNJ, que institui o Grupo Revisor de Código-Fonte das soluções do Poder Judiciário (GRC)?",
+    "alternativas": [
+      "Fiscalizar o pagamento de salários de analistas de TI",
+      "Aprovar planos de saúde dos servidores da Justiça do Trabalho",
+      "Promover a revisão de código-fonte das soluções informatizadas do Poder Judiciário para atestar requisitos de qualidade e segurança",
+      "Substituir a OAB na fiscalização de advogados",
+      "Definir a alíquota de contribuição sindical"
+    ],
+    "gabarito": "C",
+    "comentario": "A Portaria CNJ nº 131/2021 institui o Grupo Revisor de Código-Fonte das soluções informatizadas do Poder Judiciário (GRC), cuja missão central é a revisão de código-fonte para verificação de requisitos de qualidade, conformidade e segurança.",
+    "exemplo": true
+  },
+  {
+    "id": "contratacoes-de-ti-e-normativos-do-cnj-003",
+    "materia": "Contratações de TI e Normativos do CNJ",
+    "assunto": "Resolução 468/2022 (contratações de TI)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "A Resolução nº 468, de 15 de julho de 2022, do Ministério da Economia, dispõe sobre o planejamento das contratações de bens e serviços de tecnologia da informação pela Administração Pública federal.",
+    "gabarito": "C",
+    "comentario": "CERTO. A Resolução ME nº 468/2022 regulamenta o planejamento das contratações de bens e serviços de TI no âmbito da Administração Pública federal direta, autárquica e fundacional, incluindo documentos como o Plano Anual de Contratações de TIC (PCTI) e as regras para contratações dessa natureza.",
+    "exemplo": true
+  }
+]

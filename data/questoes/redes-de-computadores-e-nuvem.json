@@ -1,0 +1,55 @@
+[
+  {
+    "id": "redes-de-computadores-e-nuvem-001",
+    "materia": "Redes de Computadores e Nuvem",
+    "assunto": "Protocolos (DNS, DHCP, LDAP, NTP, SMTP, Syslog e HTTP)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Qual protocolo e porta TCP são utilizados por padrão para navegação web segura com TLS/SSL (HTTPS)?",
+    "alternativas": [
+      "HTTP na porta TCP 80",
+      "FTP na porta TCP 21",
+      "HTTPS na porta TCP 443",
+      "Telnet na porta TCP 23",
+      "SMTP na porta TCP 25"
+    ],
+    "gabarito": "C",
+    "comentario": "HTTPS (HTTP sobre TLS) utiliza TCP 443 por padrão. HTTP padrão usa 80, FTP usa 21 (controle) e 20 (dados), Telnet usa 23, SMTP usa 25 (e 587 para submissão).",
+    "exemplo": true
+  },
+  {
+    "id": "redes-de-computadores-e-nuvem-002",
+    "materia": "Redes de Computadores e Nuvem",
+    "assunto": "Gerenciamento (ICMP, SNMP e QoS)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "O protocolo ICMP opera na camada de rede e é utilizado para mensagens de diagnóstico e controle, como os pacotes echo request e echo reply do comando ping.",
+    "gabarito": "C",
+    "comentario": "CERTO. ICMP (ICMPv4 para IPv4 e ICMPv6 para IPv6) é protocolo da camada de rede responsável por relatórios de erro e mensagens de controle; o ping usa os tipos Echo Request e Echo Reply.",
+    "exemplo": true
+  },
+  {
+    "id": "redes-de-computadores-e-nuvem-003",
+    "materia": "Redes de Computadores e Nuvem",
+    "assunto": "Computação em Nuvem (NIST SP 800-145)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Segundo a definição do NIST (SP 800-145) para computação em nuvem, quais são os cinco atributos essenciais (essential characteristics)?",
+    "alternativas": [
+      "Contratação anual, servidor dedicado, acesso local exclusivo, energia própria e controle manual",
+      "Autoatendimento sob demanda, acesso amplo à rede, pool de recursos, elasticidade rápida e serviço medido",
+      "Hardware proprietário, sistema operacional único, latência zero, IP fixo e licença perpétua",
+      "Backup diário, criptografia obrigatória, firewall físico, link dedicado e SLA de 100%",
+      "Contêineres obrigatórios, linguagem Java, banco relacional, balanceador único e rede privada"
+    ],
+    "gabarito": "B",
+    "comentario": "NIST SP 800-145 define os 5 atributos essenciais: 1) On-demand self-service (autoatendimento sob demanda); 2) Broad network access (acesso amplo à rede); 3) Resource pooling (pool de recursos); 4) Rapid elasticity (elasticidade rápida); 5) Measured service (serviço medido). Os modelos de serviço são IaaS, PaaS e SaaS; os modelos de implantação são pública, privada, comunitária e híbrida.",
+    "exemplo": true
+  }
+]

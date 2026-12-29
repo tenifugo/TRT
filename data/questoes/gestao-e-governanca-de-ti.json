@@ -1,0 +1,55 @@
+[
+  {
+    "id": "gestao-e-governanca-de-ti-001",
+    "materia": "Gestão e Governança de TI",
+    "assunto": "Scrum",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "No framework Scrum, qual papel tem a responsabilidade primária de maximizar o valor do produto resultante do trabalho do time e gerenciar/ordenar o Product Backlog?",
+    "alternativas": [
+      "Scrum Master",
+      "Product Owner (PO)",
+      "Project Manager",
+      "Analista de Infraestrutura",
+      "Stakeholder externo"
+    ],
+    "gabarito": "B",
+    "comentario": "O Product Owner (PO) é responsável pelo Product Backlog (itens, ordem e valor do produto). O Scrum Master é o facilitador/responsável por fazer o Scrum ser compreendido e vivido; o Product Owner é UM por produto e um único PO ordena o backlog.",
+    "exemplo": true
+  },
+  {
+    "id": "gestao-e-governanca-de-ti-002",
+    "materia": "Gestão e Governança de TI",
+    "assunto": "COBIT 2019",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "No framework COBIT 2019 (ISACA), o domínio EDM refere-se a Evaluate, Direct and Monitor (Avaliar, Dirigir e Monitorar), agrupando processos de governança.",
+    "gabarito": "C",
+    "comentario": "CERTO. O modelo de objetivos de governança e gestão do COBIT 2019 possui os domínios: EDM (governança: Avaliar, Dirigir e Monitorar) e os domínios de gestão APO (Alinhar, Planejar e Organizar), BAI (Construir, Adquirir e Implementar), DSS (Entregar, Servir e Suportar) e MEA (Monitorar, Avaliar e Avaliar desempenho/conformidade).",
+    "exemplo": true
+  },
+  {
+    "id": "gestao-e-governanca-de-ti-003",
+    "materia": "Gestão e Governança de TI",
+    "assunto": "OKR",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em metodologias de OKR (Objectives and Key Results), como se estrutura corretamente um OKR?",
+    "alternativas": [
+      "Objetivo monetário fechado e apenas tarefas operacionais sem métrica",
+      "Objetivo de tecnologia obrigatório e metas definidas por fornecedores",
+      "Objetivo imutável por 10 anos e nenhum resultado-chave",
+      "Objetivo qualitativo, claro e inspirador, acompanhado de Resultados-chave (Key Results) mensuráveis e com prazo definido",
+      "Lista de requisitos contratuais anuais vinculados à Lei 8.112"
+    ],
+    "gabarito": "D",
+    "comentario": "OKR = Objetivo (o quê queremos alcançar: qualitativo, motivador, com prazo, ex.: trimestral) + Resultados-chave (como medimos que chegamos lá: quantitativos, mensuráveis, com metas claras).",
+    "exemplo": true
+  }
+]

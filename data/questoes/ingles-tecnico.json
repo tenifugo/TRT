@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ingles-tecnico-001",
+    "materia": "Inglês Técnico",
+    "assunto": "Inglês técnico",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Leia o trecho abaixo:\n\n\"The application uses a message broker to decouple producers from consumers. Messages are stored in queues until a consumer is ready to process them.\"\n\nSegundo o texto, qual é a principal função do \"message broker\" nesse cenário?",
+    "alternativas": [
+      "Armazenar permanentemente arquivos de imagem e vídeo",
+      "Desacoplar produtores de consumidores, enfileirando mensagens até que estejam prontas para processamento",
+      "Substituir o firewall para bloquear acessos externos",
+      "Compilar automaticamente o código-fonte em tempo de execução",
+      "Criptografar fisicamente os discos rígidos do servidor"
+    ],
+    "gabarito": "B",
+    "comentario": "Tradução livre: \"A aplicação usa um agente de mensageria (message broker) para desacoplar produtores de consumidores. As mensagens são armazenadas em filas até que um consumidor esteja pronto para processá-las.\" Decouple = desacoplar; queues = filas.",
+    "exemplo": true
+  },
+  {
+    "id": "ingles-tecnico-002",
+    "materia": "Inglês Técnico",
+    "assunto": "Inglês técnico",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Na documentação técnica em inglês, dizer que um método de API está \"deprecated\" significa que ele foi oficialmente desencorajado/descontinuado para novos usos e poderá ser removido em versões futuras, embora ainda possa estar disponível.",
+    "gabarito": "C",
+    "comentario": "CERTO. \"Deprecated\" indica recurso legado em desuso recomendado contra novas implementações; normalmente permanece funcional por compatibilidade até sua eventual \"removal\" (remoção), diferente de já ter sido imediatamente excluído.",
+    "exemplo": true
+  }
+]

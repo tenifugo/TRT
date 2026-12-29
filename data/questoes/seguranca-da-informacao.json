@@ -1,0 +1,55 @@
+[
+  {
+    "id": "seguranca-da-informacao-001",
+    "materia": "Segurança da Informação",
+    "assunto": "Criptografia simétrica e assimétrica",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "No processo de criptografia de sigilo com criptografia assimétrica (de chaves públicas), qualquer pessoa pode cifrar uma mensagem usando a chave pública do destinatário, mas somente o destinatário, com sua chave privada, consegue decifrá-la.",
+    "gabarito": "C",
+    "comentario": "CERTO. Na confidencialidade assimétrica usa-se: cifra com a chave PÚBLICA do destinatário → decifra com a chave PRIVADA do destinatário. Na assinatura digital faz-se o inverso no papel das chaves: assina com a chave PRIVADA do autor → verifica com a chave PÚBLICA do autor.",
+    "exemplo": true
+  },
+  {
+    "id": "seguranca-da-informacao-002",
+    "materia": "Segurança da Informação",
+    "assunto": "Ataques cibernéticos (DDoS, bruteforce, phishing, APT e outros)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Criminosos enviam e-mails falsos imitando o banco ou o setor de TI do órgão público, induzindo o servidor a acessar um site falso e informar suas credenciais. Esse tipo de ataque é denominado:",
+    "alternativas": [
+      "DDoS (negação distribuída de serviço)",
+      "Brute force (força bruta)",
+      "Phishing",
+      "Smurf attack",
+      "SQL Injection"
+    ],
+    "gabarito": "C",
+    "comentario": "Phishing é a tentativa de enganar a vítima por mensagens/sites fraudulentos que imitam fontes legítimas para capturar dados sensíveis. Spear phishing é a versão direcionada e personalizada a uma vítima específica.",
+    "exemplo": true
+  },
+  {
+    "id": "seguranca-da-informacao-003",
+    "materia": "Segurança da Informação",
+    "assunto": "Certificação digital e ICP-Brasil",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "O uso de assinatura digital em um documento eletrônico garante, diretamente, quais propriedades de segurança da informação?",
+    "alternativas": [
+      "Confidencialidade (sigilo do conteúdo) e disponibilidade",
+      "Autenticidade do signatário, integridade do documento e não-repúdio",
+      "Anonimato do remetente e compressão de dados",
+      "Apenas a disponibilidade dos servidores",
+      "Backup automático e tolerância a falhas"
+    ],
+    "gabarito": "B",
+    "comentario": "Assinatura digital (hash assinado com a chave privada do autor) garante autenticidade (quem assinou), integridade (documento não foi alterado) e não-repúdio (autor não pode negar a autoria). Ela NÃO garante confidencialidade — para ocultar o conteúdo, é preciso cifrar o documento.",
+    "exemplo": true
+  }
+]

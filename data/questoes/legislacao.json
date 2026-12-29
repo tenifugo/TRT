@@ -1,0 +1,55 @@
+[
+  {
+    "id": "legislacao-001",
+    "materia": "Legislação",
+    "assunto": "Lei 8.112/1990 — Provimento, vacância e remoção",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "De acordo com o art. 8º da Lei nº 8.112/1990, são formas de provimento de cargo público, EXCETO:",
+    "alternativas": [
+      "Nomeação",
+      "Reversão",
+      "Redistribuição",
+      "Reintegração",
+      "Aproveitamento"
+    ],
+    "gabarito": "C",
+    "comentario": "Art. 8º: são formas de provimento de cargo público: I nomeação, II promoção, III readaptação, IV reversão, V aproveitamento, VI reintegração, VII recondução. Redistribuição é forma de deslocamento de cargo ou de servidor (art. 37), não forma de provimento.",
+    "exemplo": true
+  },
+  {
+    "id": "legislacao-002",
+    "materia": "Legislação",
+    "assunto": "Lei 8.112/1990 — Direitos, vantagens e licenças",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, a licença para capacitação poderá ser concedida ao servidor, a critério da Administração, após cada 3 (três) anos de efetivo exercício.",
+    "gabarito": "E",
+    "comentario": "ERRADO. Art. 87: a licença para capacitação poderá ser concedida, a critério da Administração, após cada período de 5 (cinco) anos de efetivo exercício (não 3 anos).",
+    "exemplo": true
+  },
+  {
+    "id": "legislacao-003",
+    "materia": "Legislação",
+    "assunto": "Lei 9.784/1999 — Processo administrativo federal",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Conforme a Lei nº 9.784/1999, o prazo máximo para que a Administração decida o processo administrativo, bem como sua regra de prorrogação, é:",
+    "alternativas": [
+      "10 dias, improrrogáveis",
+      "30 dias, prorrogável por mais 30 dias, desde que motivado",
+      "60 dias, sempre improrrogáveis",
+      "90 dias, prorrogáveis por metade uma única vez",
+      "15 dias úteis, com suspensão automática por 90 dias"
+    ],
+    "gabarito": "B",
+    "comentario": "Art. 49, caput e parágrafo único: o prazo máximo para decisão é de 30 dias, prorrogável por igual período quando o motivo justificador for explícito (desde que motivado).",
+    "exemplo": true
+  }
+]

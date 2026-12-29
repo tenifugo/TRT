@@ -1,0 +1,55 @@
+[
+  {
+    "id": "direito-administrativo-001",
+    "materia": "Direito Administrativo",
+    "assunto": "Atos administrativos (atributos, requisitos, extinção)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "A revogação de um ato administrativo legítimo ocorre em razão de:",
+    "alternativas": [
+      "Ilegalidade formal ou material verificada na origem",
+      "Conveniência e oportunidade do administrador público (juízo de mérito)",
+      "Vício insanável de competência do órgão editor",
+      "Corrupção passiva comprovada em processo criminal",
+      "Simulação ou fraude no procedimento licitatório"
+    ],
+    "gabarito": "B",
+    "comentario": "Ato legítimo revoga-se por conveniência e oportunidade (mérito administrativo), com efeitos ex nunc, não alcançando direitos adquiridos (art. 53 da Lei 9.784/1999). Ilegalidade e vícios de origem geram ANULAÇÃO (efeitos ex tunc).",
+    "exemplo": true
+  },
+  {
+    "id": "direito-administrativo-002",
+    "materia": "Direito Administrativo",
+    "assunto": "Atos administrativos (atributos, requisitos, extinção)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Autoexecutoriedade é o atributo do ato administrativo que permite sua imposição unilateral ao administrado, independentemente de sua concordância prévia.",
+    "gabarito": "E",
+    "comentario": "ERRADO. A descrição é de IMPERATIVIDADE (imposição unilateral da vontade administrativa). Autoexecutoriedade é a possibilidade de a Administração executar o ato diretamente, sem necessidade de recorrer ao Poder Judiciário.",
+    "exemplo": true
+  },
+  {
+    "id": "direito-administrativo-003",
+    "materia": "Direito Administrativo",
+    "assunto": "Licitações e contratos (Lei 14.133/2021)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "São modalidades de licitação previstas na Lei nº 14.133/2021 (Nova Lei de Licitações):",
+    "alternativas": [
+      "Concorrência, tomada de preços e convite",
+      "Pregão e diálogo competitivo",
+      "Carta convite, concurso e credenciamento",
+      "Tomada de preços e diálogo competitivo",
+      "Chamamento público e pregão"
+    ],
+    "gabarito": "B",
+    "comentario": "Art. 28 da Lei 14.133/2021: são modalidades de licitação: I pregão; II concurso; III leilão; IV diálogo competitivo. Concorrência e tomada de preços deixaram de ser modalidades autônomas (concordância e tomada de preços foram absorvidas no pregão).",
+    "exemplo": true
+  }
+]

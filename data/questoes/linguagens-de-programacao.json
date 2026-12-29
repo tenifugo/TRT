@@ -1,0 +1,55 @@
+[
+  {
+    "id": "linguagens-de-programacao-001",
+    "materia": "Linguagens de Programação",
+    "assunto": "Java",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em Java, qual palavra-chave, quando aplicada na declaração de uma classe, impede que ela seja estendida por outra classe (herança)?",
+    "alternativas": [
+      "static",
+      "final",
+      "abstract",
+      "private",
+      "volatile"
+    ],
+    "gabarito": "B",
+    "comentario": "Uma classe declarada com final não pode ser estendida (ex.: public final class X {}). O modificador final em métodos impede sobrescrita; em variáveis, impede reatribuição. (No Java moderno existe também sealed com permits, que restringe subclasses a uma lista fechada, mas não impede extensão por completo.)",
+    "exemplo": true
+  },
+  {
+    "id": "linguagens-de-programacao-002",
+    "materia": "Linguagens de Programação",
+    "assunto": "JavaScript",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Em JavaScript, o operador \"===\" (igualdade estrita) converte automaticamente os tipos dos operandos antes de comparar seus valores.",
+    "gabarito": "E",
+    "comentario": "ERRADO. É o operador \"==\" que realiza coerção (conversão) de tipos. O operador \"===\" compara tipo E valor sem conversão automática: \"5\" === 5 resulta em false.",
+    "exemplo": true
+  },
+  {
+    "id": "linguagens-de-programacao-003",
+    "materia": "Linguagens de Programação",
+    "assunto": "Python 3",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em Python 3, qual será a saída da expressão: list(map(lambda x: x * 2, [1, 2, 3]))?",
+    "alternativas": [
+      "[2, 4, 6]",
+      "[1, 4, 9]",
+      "(2, 4, 6)",
+      "[1, 2, 3]",
+      "[[2], [4], [6]]"
+    ],
+    "gabarito": "A",
+    "comentario": "map aplica a função lambda (que dobra cada elemento) a cada item da lista, produzindo o iterável [2, 4, 6] após a conversão com list().",
+    "exemplo": true
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "nocoes-de-informatica-001",
+    "materia": "Noções de Informática",
+    "assunto": "LibreOffice Calc",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "No LibreOffice Calc, configurado em português, qual fórmula calcula corretamente a média aritmética dos valores numéricos contidos nas células de A1 até A10?",
+    "alternativas": [
+      "=MED(A1:A10)",
+      "=MÉDIA[A1:A10]",
+      "=MÉDIA(A1-A10)",
+      "=MÉDIA(A1:A10)",
+      "=MÉDIA(A1;A20)"
+    ],
+    "gabarito": "D",
+    "comentario": "A função MÉDIA recebe um intervalo delimitado por dois-pontos e parênteses: =MÉDIA(A1:A10). A usa função inexistente; B usa colchetes indevidos; C usa operador aritmético de subtração em vez de intervalo; E usa ponto e vírgula (que separa argumentos distintos) e intervalo A1;A20 errado para A1:A10.",
+    "exemplo": true
+  },
+  {
+    "id": "nocoes-de-informatica-002",
+    "materia": "Noções de Informática",
+    "assunto": "Windows 10",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "No Windows 10, o atalho Alt + F4 fecha a janela do programa que está em primeiro plano; quando pressionado na Área de Trabalho, exibe a caixa de diálogo para desligar o computador.",
+    "gabarito": "C",
+    "comentario": "CERTO. Alt + F4 fecha a janela ativa (ou encerra o aplicativo em foco) e, quando a área de trabalho está em foco, abre a janela \"Ferramenta Fechar Aplicativos/Windows\" para desligar/reiniciar.",
+    "exemplo": true
+  },
+  {
+    "id": "nocoes-de-informatica-003",
+    "materia": "Noções de Informática",
+    "assunto": "Segurança (malwares, spam, phishing)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Qual tipo de malware se caracteriza principalmente por criptografar os arquivos da vítima e exigir o pagamento de um resgate para (supostamente) liberá-los?",
+    "alternativas": [
+      "Adware",
+      "Spyware de captura de tela",
+      "Ransomware",
+      "Cavalo de troia apenas de backdoor sem cifragem",
+      "Cookie de rastreamento"
+    ],
+    "gabarito": "C",
+    "comentario": "Ransomware (do inglês ransom = resgate) sequestra dados, geralmente por criptografia, exigindo pagamento. Adware exibe publicidade indesejada; spyware espiona atividades/dados; cookies são pequenos arquivos de navegação.",
+    "exemplo": true
+  }
+]

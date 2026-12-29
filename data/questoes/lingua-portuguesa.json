@@ -1,0 +1,55 @@
+[
+  {
+    "id": "lingua-portuguesa-001",
+    "materia": "Língua Portuguesa",
+    "assunto": "Crase",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Assinale a alternativa em que o emprego do acento grave, indicativo de crase, está correto, conforme a norma-padrão da língua portuguesa.",
+    "alternativas": [
+      "A servidora entregou o parecer à diretoria do tribunal.",
+      "O analista retornou à São Paulo após o recesso judiciário.",
+      "O relatório foi encaminhado à projetos de baixa complexidade.",
+      "Refere-se à questões que ainda não foram respondidas.",
+      "O perito posicionou-se frente à frente com os candidatos."
+    ],
+    "gabarito": "A",
+    "comentario": "Em A, \"entregar\" exige preposição \"a\" (entregar algo a alguém) e \"diretoria\" admite artigo feminino \"a\": a + a = à. Em B, \"São Paulo\" não exige artigo feminino nesse emprego (ir a São Paulo), logo não ocorre crase. Em C, \"a projetos\" (plural) está sem crase, logo \"à projetos\" está errado. Em D, \"à questões\" também está errado (seria \"a questões\" ou \"às questões\"). Em E, na locução \"frente a frente\" não se usa acento grave.",
+    "exemplo": true
+  },
+  {
+    "id": "lingua-portuguesa-002",
+    "materia": "Língua Portuguesa",
+    "assunto": "Concordância verbal e nominal",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Na oração \"Fazem cinco anos que o sistema entrou em operação no tribunal\", o verbo \"fazer\" está empregado corretamente, pois concorda com o núcleo do sujeito \"anos\".",
+    "gabarito": "E",
+    "comentario": "ERRADO. O verbo \"fazer\" indicando tempo decorrido é impessoal (não possui sujeito), permanecendo na 3ª pessoa do singular: \"Faz cinco anos que o sistema entrou em operação\".",
+    "exemplo": true
+  },
+  {
+    "id": "lingua-portuguesa-003",
+    "materia": "Língua Portuguesa",
+    "assunto": "Regência verbal e nominal",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Assinale a alternativa cuja regência verbal está de acordo com a norma-padrão da língua portuguesa.",
+    "alternativas": [
+      "O servidor obedeceu o regulamento interno sem questionar.",
+      "Preciso de você para revisar este processo hoje.",
+      "O analista preferiu mais trabalhar em casa do que presencialmente.",
+      "Não me esqueci o código de acesso ao sistema.",
+      "Nós chegamos em Belo Horizonte na segunda-feira passada."
+    ],
+    "gabarito": "B",
+    "comentario": "Em B, \"precisar\" no sentido de necessitar é transitivo indireto e exige a preposição \"de\" (preciso de você). Correções: A) obedeceu AO regulamento; C) preferiu trabalhar em casa A trabalhar presencialmente (sem \"mais\"); D) não me esqueci DO código (ou esqueci o código sem pronome); E) chegamos A Belo Horizonte (norma-padrão prefere preposição a com verbos de chegada).",
+    "exemplo": true
+  }
+]

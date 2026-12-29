@@ -1,0 +1,35 @@
+[
+  {
+    "id": "direito-constitucional-001",
+    "materia": "Direito Constitucional",
+    "assunto": "Direitos e garantias fundamentais",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Servidor público estadual pretende obter certidão para conhecer informações relativas à sua pessoa constantes de banco de dados de órgão governamental estadual. Para garantir esse direito, cabe:",
+    "alternativas": [
+      "Mandado de segurança coletivo",
+      "Habeas corpus",
+      "Habeas data",
+      "Mandado de injunção individual",
+      "Ação popular"
+    ],
+    "gabarito": "C",
+    "comentario": "Art. 5º, LXXII da CF: conceder-se-á habeas data para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público.",
+    "exemplo": true
+  },
+  {
+    "id": "direito-constitucional-002",
+    "materia": "Direito Constitucional",
+    "assunto": "Poder Judiciário, Justiça do Trabalho e CNJ",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Segundo o art. 103-B da Constituição Federal, o Conselho Nacional de Justiça compõe-se de 15 (quinze) membros, com mandato de 2 (dois) anos, admitida 1 (uma) recondução.",
+    "gabarito": "C",
+    "comentario": "CERTO. Art. 103-B, caput: o CNJ compõe-se de 15 membros com mandato de 2 anos, admitida uma recondução.",
+    "exemplo": true
+  }
+]

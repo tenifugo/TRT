@@ -1,0 +1,227 @@
+{
+  "editalReferencia": "Baseado no Edital TRT 3ª Região (MG) 01/2022 (FUMARC) — Analista Judiciário, Área Apoio Especializado, Especialidade Tecnologia da Informação. Novo concurso autorizado (RA 204/2026), edital esperado em 2027 com banca ainda não definida.",
+  "grupos": [
+    {
+      "id": "gerais",
+      "nome": "Conhecimentos Gerais"
+    },
+    {
+      "id": "especificos",
+      "nome": "Conhecimentos Específicos — TI"
+    }
+  ],
+  "materias": [
+    {
+      "nome": "Língua Portuguesa",
+      "grupo": "gerais",
+      "assuntos": [
+        "Compreensão e interpretação de textos",
+        "Coesão e coerência textual",
+        "Significação contextual de palavras",
+        "Crase",
+        "Tempos e modos verbais",
+        "Emprego e colocação de pronomes",
+        "Regência verbal e nominal",
+        "Concordância verbal e nominal",
+        "Pontuação",
+        "Variação linguística"
+      ]
+    },
+    {
+      "nome": "Noções de Informática",
+      "grupo": "gerais",
+      "assuntos": [
+        "Windows 10",
+        "LibreOffice Writer",
+        "LibreOffice Calc",
+        "LibreOffice Impress",
+        "Microsoft Word 2016",
+        "Microsoft Excel 2016",
+        "Microsoft PowerPoint 2016",
+        "Microsoft Outlook 2016",
+        "Navegadores (Chrome e Firefox)",
+        "Segurança (malwares, spam, phishing)"
+      ]
+    },
+    {
+      "nome": "Legislação",
+      "grupo": "gerais",
+      "assuntos": [
+        "Lei 8.112/1990 — Provimento, vacância e remoção",
+        "Lei 8.112/1990 — Direitos, vantagens e licenças",
+        "Lei 8.112/1990 — Regime disciplinar e PAD",
+        "Lei 9.784/1999 — Processo administrativo federal",
+        "Lei 8.429/1992 — Improbidade administrativa",
+        "Lei 13.709/2018 — LGPD",
+        "Lei 13.146/2015 — Lei Brasileira de Inclusão",
+        "Regimento Interno do TRT 3",
+        "Código de Ética do TRT3"
+      ]
+    },
+    {
+      "nome": "Direito Constitucional",
+      "grupo": "gerais",
+      "assuntos": [
+        "Conceito e aplicabilidade da Constituição",
+        "Princípios fundamentais",
+        "Direitos e garantias fundamentais",
+        "Direitos sociais, nacionalidade e políticos",
+        "Organização político-administrativa do Estado",
+        "Administração Pública na CF",
+        "Poder Legislativo e processo legislativo",
+        "Poder Executivo",
+        "Poder Judiciário, Justiça do Trabalho e CNJ"
+      ]
+    },
+    {
+      "nome": "Direito Administrativo",
+      "grupo": "gerais",
+      "assuntos": [
+        "Princípios básicos da Administração Pública",
+        "Organização administrativa (direta e indireta)",
+        "Poderes administrativos e abuso de poder",
+        "Atos administrativos (atributos, requisitos, extinção)",
+        "Discricionariedade e vinculação",
+        "Servidores públicos e Lei 8.112/1990",
+        "Licitações e contratos (Lei 14.133/2021)",
+        "Responsabilidade extracontratual do Estado",
+        "Improbidade administrativa (Lei 8.429/1992)",
+        "Processo administrativo (Lei 9.784/1999)"
+      ]
+    },
+    {
+      "nome": "Linguagens de Programação",
+      "grupo": "especificos",
+      "assuntos": ["Java", "JavaScript", "TypeScript", "Python 3"]
+    },
+    {
+      "nome": "Desenvolvimento Web e Testes",
+      "grupo": "especificos",
+      "assuntos": [
+        "HTML5 e CSS3",
+        "Angular e Angular Material",
+        "Bootstrap",
+        "Node.js",
+        "Jakarta EE 8",
+        "Testes de software, JUnit e Mockito",
+        "Servidores (JBoss, Tomcat e WildFly)"
+      ]
+    },
+    {
+      "nome": "Arquitetura, Microsserviços e PDPJ-Br",
+      "grupo": "especificos",
+      "assuntos": [
+        "Arquitetura de sistemas (cliente/servidor, monólito, microserviços, eventos)",
+        "API RESTful e JSON",
+        "Spring, Spring Boot e Spring Cloud (Eureka, Zuul)",
+        "Swagger, MapStruct e API Gateway",
+        "Persistência (JPA 2, Hibernate, Envers, Flyway)",
+        "H2 Database",
+        "SSO, Keycloak e OAuth2",
+        "Mensageria (RabbitMQ, Webhooks e APIs reversas)"
+      ]
+    },
+    {
+      "nome": "Banco de Dados",
+      "grupo": "especificos",
+      "assuntos": [
+        "Banco de dados relacional e modelo E-R",
+        "Linguagem SQL",
+        "PL/SQL",
+        "Oracle 11g ou superior",
+        "SQL Server"
+      ]
+    },
+    {
+      "nome": "Business Intelligence e IA",
+      "grupo": "especificos",
+      "assuntos": [
+        "Data Warehouse, Data Mining e OLAP",
+        "Pré-processamento de dados estruturados e não estruturados",
+        "Modelos supervisionados (preditivos) e não supervisionados (descritivos)",
+        "Avaliação de modelos (overfitting, métricas, curva ROC)",
+        "Ferramentas (scikit-learn, Keras e PyTorch)"
+      ]
+    },
+    {
+      "nome": "DevOps e DevSecOps",
+      "grupo": "especificos",
+      "assuntos": [
+        "Git, GitLab e Gitflow",
+        "Integração e entrega contínua (CI/CD e Jenkins)",
+        "Maven",
+        "Proxy reverso, SSL offloading e balanceamento de carga",
+        "JSON Web Tokens (JWT)",
+        "Virtualização e conteinerização (Docker)"
+      ]
+    },
+    {
+      "nome": "Sistemas Operacionais e Armazenamento",
+      "grupo": "especificos",
+      "assuntos": [
+        "Gerência de processos, threads e escalonamento",
+        "Gerência de memória (paginação e segmentação)",
+        "Sistemas de arquivos (inodes, journaling, links, fragmentação)",
+        "Windows (Active Directory, RDS, Failover Cluster, WSUS, PowerShell)",
+        "Linux (rpm/deb, systemd, LVM, iptables, bash)",
+        "SAN (zoning, fabric, ISL, NPIV, Fibre Channel) e RAID",
+        "Protocolos SMB e NFS; armazenamento por objeto (S3) e por bloco",
+        "Backup (Tape e VTL)"
+      ]
+    },
+    {
+      "nome": "Redes de Computadores e Nuvem",
+      "grupo": "especificos",
+      "assuntos": [
+        "Meios de transmissão, Ethernet e Wireless",
+        "VLAN e LACP",
+        "Modelo TCP/IP (IPv4, IPv6, ARP, TCP e UDP)",
+        "Gerenciamento (ICMP, SNMP e QoS)",
+        "Roteamento (OSPF e BGP)",
+        "Protocolos (DNS, DHCP, LDAP, NTP, SMTP, Syslog e HTTP)",
+        "Voz sobre IP (SIP e RTP)",
+        "Monitoramento e logs (Zabbix, ELK, Prometheus, Grafana, Fluentd)",
+        "Computação em Nuvem (NIST SP 800-145)"
+      ]
+    },
+    {
+      "nome": "Segurança da Informação",
+      "grupo": "especificos",
+      "assuntos": [
+        "Segurança de infraestrutura (Firewall, IDS/IPS, SIEM, ZTNA, PAM, VPN, Webproxy, NGAV)",
+        "Desenvolvimento seguro (OWASP SKF e NIST SSDF)",
+        "Normas ABNT (27001, 27002, 27005, 27035-3, 22301) e CIS Controls v8",
+        "Malwares (vírus, worm, adware e ransomware)",
+        "Ataques cibernéticos (DDoS, bruteforce, phishing, APT e outros)",
+        "Confidencialidade, integridade, disponibilidade, autenticação e não-repúdio",
+        "Criptografia simétrica e assimétrica",
+        "Certificação digital e ICP-Brasil"
+      ]
+    },
+    {
+      "nome": "Gestão e Governança de TI",
+      "grupo": "especificos",
+      "assuntos": ["COBIT 2019", "ITIL v3 e v4", "OKR", "Manifesto Ágil", "Scrum", "Kanban", "Lean Development"]
+    },
+    {
+      "nome": "Contratações de TI e Normativos do CNJ",
+      "grupo": "especificos",
+      "assuntos": [
+        "Resolução 468/2022 (contratações de TI)",
+        "Estudos Técnicos Preliminares e Termos de Referência",
+        "Pesquisa de preços (IN SEGES/ME 65/2021)",
+        "Resolução CNJ 91/2009",
+        "Resolução CNJ 335/2020 (PJe e PDPJ-Br)",
+        "Portaria CNJ 252/2020 (governança PDPJ-Br)",
+        "Portaria CNJ 253/2020 (diretrizes técnicas PDPJ-Br)",
+        "Portaria CNJ 131/2021 (Grupo Revisor de Código-Fonte)",
+        "Resolução CNJ 396/2021 e Portaria CNJ 162/2021 (ENSEC-PJ)"
+      ]
+    },
+    {
+      "nome": "Inglês Técnico",
+      "grupo": "especificos",
+      "assuntos": ["Inglês técnico"]
+    }
+  ]
+}

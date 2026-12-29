@@ -1,0 +1,55 @@
+[
+  {
+    "id": "banco-de-dados-001",
+    "materia": "Banco de Dados",
+    "assunto": "Linguagem SQL",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em SQL, qual cláusula é usada para filtrar grupos de registros após a aplicação de funções de agregação (como COUNT, SUM ou AVG), quando combinada com GROUP BY?",
+    "alternativas": [
+      "WHERE",
+      "ORDER BY",
+      "HAVING",
+      "DISTINCT",
+      "ON"
+    ],
+    "gabarito": "C",
+    "comentario": "HAVING filtra os grupos produzidos pelo GROUP BY com base em condições sobre agregados (ex.: HAVING COUNT(*) > 5). WHERE filtra linhas individuais ANTES do agrupamento.",
+    "exemplo": true
+  },
+  {
+    "id": "banco-de-dados-002",
+    "materia": "Banco de Dados",
+    "assunto": "Banco de dados relacional e modelo E-R",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Uma relação está na Segunda Forma Normal (2FN) quando está na 1FN e todo atributo não-chave depende de forma integral (completa) da chave primária, inexistindo dependência funcional parcial em relação a parte da chave.",
+    "gabarito": "C",
+    "comentario": "CERTO. Dependência parcial ocorre quando um atributo não-chave depende apenas de uma parte de uma chave primária composta; eliminá-la é justamente a regra da 2FN.",
+    "exemplo": true
+  },
+  {
+    "id": "banco-de-dados-003",
+    "materia": "Banco de Dados",
+    "assunto": "Oracle 11g ou superior",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em Oracle Database, qual comando remove todas as linhas de uma tabela sendo uma operação DDL (não podendo ser desfeita por um ROLLBACK comum)?",
+    "alternativas": [
+      "DELETE FROM tabela",
+      "TRUNCATE TABLE tabela",
+      "ROLLBACK TO SAVEPOINT",
+      "ALTER TABLE tabela MODIFY",
+      "UPDATE tabela SET coluna = NULL"
+    ],
+    "gabarito": "B",
+    "comentario": "TRUNCATE TABLE é DDL: esvazia a tabela rapidamente (desalocando segmentos) e confirma implicitamente a transação, não permitindo ROLLBACK comum. DELETE é DML e pode ser revertido por ROLLBACK.",
+    "exemplo": true
+  }
+]

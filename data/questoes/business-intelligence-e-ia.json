@@ -1,0 +1,55 @@
+[
+  {
+    "id": "business-intelligence-e-ia-001",
+    "materia": "Business Intelligence e IA",
+    "assunto": "Data Warehouse, Data Mining e OLAP",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "No contexto de Business Intelligence, a tecnologia OLAP (Online Analytical Processing) caracteriza-se principalmente por:",
+    "alternativas": [
+      "Processar transações operacionais individuais em tempo real (OLTP) com foco em concorrência máxima",
+      "Permitir análises multidimensionais de grandes volumes de dados organizados em fatos e dimensões (cubos), com operações como slice, dice, roll-up e drill-down",
+      "Substituir completamente o banco de dados transacional para controle de estoque diário",
+      "Executar exclusivamente consultas sem agregação em tabelas planas sem relacionamentos",
+      "Armazenar apenas imagens não estruturadas sem índices"
+    ],
+    "gabarito": "B",
+    "comentario": "OLAP é voltado à análise e exploração multidimensional de dados históricos (fatos e dimensões, hierarquias), diferentemente de OLTP (transacional, operacional).",
+    "exemplo": true
+  },
+  {
+    "id": "business-intelligence-e-ia-002",
+    "materia": "Business Intelligence e IA",
+    "assunto": "Avaliação de modelos (overfitting, métricas, curva ROC)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "Quando um modelo de aprendizado de máquina apresenta excelente desempenho nos dados de treinamento, mas desempenho muito inferior nos dados de validação, dizemos que ocorreu overfitting (sobreajuste).",
+    "gabarito": "C",
+    "comentario": "CERTO. Overfitting (sobreajuste) ocorre quando o modelo memoriza ruídos/detalhes específicos do treino, perdendo capacidade de generalização para dados novos (validação/teste). O oposto (mal treinamento nos próprios dados de treino) é underfitting.",
+    "exemplo": true
+  },
+  {
+    "id": "business-intelligence-e-ia-003",
+    "materia": "Business Intelligence e IA",
+    "assunto": "Modelos supervisionados (preditivos) e não supervisionados (descritivos)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Qual das técnicas abaixo é um algoritmo de aprendizado de máquina supervisionado utilizado tanto para classificação quanto para regressão?",
+    "alternativas": [
+      "K-Means",
+      "K-Nearest Neighbors (KNN)",
+      "PCA (Análise de Componentes Principais)",
+      "Apriori",
+      "DBSCAN"
+    ],
+    "gabarito": "B",
+    "comentario": "KNN (K vizinhos mais próximos) é supervisionado e resolve tarefas de classificação (classe majoritária entre vizinhos) e regressão (média/ponderação dos valores). K-Means e DBSCAN são clustering (não supervisionado), PCA é redução de dimensionalidade e Apriori é regras de associação.",
+    "exemplo": true
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "desenvolvimento-web-e-testes-001",
+    "materia": "Desenvolvimento Web e Testes",
+    "assunto": "HTML5 e CSS3",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em HTML5, qual elemento semântico é mais apropriado para representar uma composição independente e autônoma, que faria sentido ser distribuída ou republicada separadamente (como uma notícia ou post de blog)?",
+    "alternativas": [
+      "<footer>",
+      "<aside>",
+      "<article>",
+      "<div>",
+      "<nav>"
+    ],
+    "gabarito": "C",
+    "comentario": "<article> representa conteúdo independente e auto-contido, distribuível/reutilizável. <aside> é conteúdo tangencial (barra lateral), <nav> é bloco de navegação, <footer> é rodapé e <div> é apenas contêiner genérico sem semântica.",
+    "exemplo": true
+  },
+  {
+    "id": "desenvolvimento-web-e-testes-002",
+    "materia": "Desenvolvimento Web e Testes",
+    "assunto": "Testes de software, JUnit e Mockito",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "No framework Mockito utilizado com JUnit em projetos Java, qual anotação cria um objeto simulado (mock), enquanto outra anotação injeta os mocks criados na classe sob teste?",
+    "alternativas": [
+      "@Entity",
+      "@Bean",
+      "@Autowired",
+      "@Mock",
+      "@RequestMapping"
+    ],
+    "gabarito": "D",
+    "comentario": "@Mock cria o dublê de teste (mock) e @InjectMocks instancia a classe sob teste injetando os mocks nela. @Entity (JPA), @Bean (Spring), @Autowired (injeção Spring) e @RequestMapping (Spring MVC) não pertencem ao Mockito.",
+    "exemplo": true
+  },
+  {
+    "id": "desenvolvimento-web-e-testes-003",
+    "materia": "Desenvolvimento Web e Testes",
+    "assunto": "HTML5 e CSS3",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "No CSS3, o seletor \"div > p\" seleciona apenas os elementos <p> que são filhos diretos de um elemento <div>, excluindo <p> que sejam netos (dentro de outra tag intermediária).",
+    "gabarito": "C",
+    "comentario": "CERTO. O combinador \">\" (filho direto) seleciona somente filhos imediatos, diferentemente do espaço em branco (\"div p\"), que seleciona qualquer descendente.",
+    "exemplo": true
+  }
+]

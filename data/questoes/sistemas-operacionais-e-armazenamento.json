@@ -1,0 +1,55 @@
+[
+  {
+    "id": "sistemas-operacionais-e-armazenamento-001",
+    "materia": "Sistemas Operacionais e Armazenamento",
+    "assunto": "Gerência de memória (paginação e segmentação)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Em um sistema operacional com memória virtual paginada, uma falha de página (page fault) ocorre quando:",
+    "alternativas": [
+      "O processador tenta executar uma instrução ilegal de máquina",
+      "Um processo acessa um endereço de página virtual que não está presente na memória principal (RAM) naquele momento",
+      "O disco rígido atinge temperatura acima do limite físico",
+      "Dois processos tentam acessar a mesma porta TCP simultaneamente",
+      "O sistema operacional reinicia por falha de energia"
+    ],
+    "gabarito": "B",
+    "comentario": "O page fault é uma exceção/trap de hardware gerada pelo MMU quando o bit de presença da página é zero: o SO busca a página no armazenamento secundário (arquivo de página/swap) e a traz para a RAM, retomando a instrução.",
+    "exemplo": true
+  },
+  {
+    "id": "sistemas-operacionais-e-armazenamento-002",
+    "materia": "Sistemas Operacionais e Armazenamento",
+    "assunto": "SAN (zoning, fabric, ISL, NPIV, Fibre Channel) e RAID",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Qual configuração de RAID utiliza exclusivamente espelhamento (mirroring), exige número par de discos e mantém metade da capacidade total útil, tolerando a falha de um disco por par espelhado?",
+    "alternativas": [
+      "RAID 0",
+      "RAID 5",
+      "RAID 1",
+      "RAID 6",
+      "JBOD"
+    ],
+    "gabarito": "C",
+    "comentario": "RAID 1 espelha os dados entre dois discos: capacidade útil de 50%, sem striping (RAID 0 não tem redundância; RAID 5 usa paridade distribuída de 1 bloco; RAID 6 usa dupla paridade; JBOD é apenas junção linear sem redundância).",
+    "exemplo": true
+  },
+  {
+    "id": "sistemas-operacionais-e-armazenamento-003",
+    "materia": "Sistemas Operacionais e Armazenamento",
+    "assunto": "Linux (rpm/deb, systemd, LVM, iptables, bash)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "No sistema operacional Linux, o diretório /etc armazena tradicionalmente arquivos de configuração do sistema e de serviços, como configurações de rede e o gerenciador de inicialização.",
+    "gabarito": "C",
+    "comentario": "CERTO. /etc concentra arquivos de configuração específicos do host (ex.: /etc/hosts, /etc/fstab, /etc/ssh). Executáveis de usuário ficam tipicamente em /usr/bin ou /bin, bibliotecas em /lib e dados variáveis (logs) em /var.",
+    "exemplo": true
+  }
+]

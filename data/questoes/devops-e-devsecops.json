@@ -1,0 +1,55 @@
+[
+  {
+    "id": "devops-e-devsecops-001",
+    "materia": "DevOps e DevSecOps",
+    "assunto": "Virtualização e conteinerização (Docker)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Qual comando Docker constrói (build) uma imagem a partir de um Dockerfile presente no diretório atual, atribuindo a ela o nome e a tag \"sistema-ti:1.0\"?",
+    "alternativas": [
+      "docker run sistema-ti:1.0 Dockerfile",
+      "docker pull sistema-ti:1.0 .",
+      "docker ps -a sistema-ti:1.0",
+      "docker build -t sistema-ti:1.0 .",
+      "docker exec sistema-ti:1.0 build"
+    ],
+    "gabarito": "D",
+    "comentario": "docker build -t <nome>:<tag> <contexto> constrói a imagem lendo o Dockerfile no contexto indicado (o ponto \".\" representa o diretório atual). docker pull baixa imagem do registry; docker run executa um contêiner a partir de imagem.",
+    "exemplo": true
+  },
+  {
+    "id": "devops-e-devsecops-002",
+    "materia": "DevOps e DevSecOps",
+    "assunto": "Git, GitLab e Gitflow",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "CE",
+    "enunciado": "No Git, o comando \"git merge <branch>\" incorpora o histórico e as alterações de outra branch na branch atual, podendo criar um commit de merge e preservando a ancestralidade dos dois ramos.",
+    "gabarito": "C",
+    "comentario": "CERTO. O merge combina duas linhas de desenvolvimento (fast-forward quando linear ou merge commit com dois pais), diferentemente do rebase, que reescreve/aplica novamente os commits sobre uma nova base.",
+    "exemplo": true
+  },
+  {
+    "id": "devops-e-devsecops-003",
+    "materia": "DevOps e DevSecOps",
+    "assunto": "JSON Web Tokens (JWT)",
+    "banca": "Autoral",
+    "ano": 2027,
+    "concurso": "Referência TRT-MG (Edital 01/2022)",
+    "tipo": "MC",
+    "enunciado": "Um JSON Web Token (JWT) compacto, codificado em Base64Url, é composto classicamente por três partes separadas por pontos. Quais são elas?",
+    "alternativas": [
+      "Usuário, senha e salt",
+      "IP de origem, IP de destino e porta",
+      "Chave pública, chave privada e certificado raiz",
+      "Cabeçalho (header), carga útil (payload) e assinatura (signature)",
+      "Algoritmo hash, nonce e IV"
+    ],
+    "gabarito": "D",
+    "comentario": "Um JWT possui formato header.payload.signature. O cabeçalho informa tipo e algoritmo de assinatura; o payload contém as claims (ex.: sub, exp, roles); a assinatura garante integridade e autenticidade do token (não criptografa o payload por padrão — JWT assinado NÃO é cifrado!).",
+    "exemplo": true
+  }
+]
